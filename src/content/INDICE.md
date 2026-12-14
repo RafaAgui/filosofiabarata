@@ -1,6 +1,7 @@
 # Indice del blog: Filosofia Barata
 
-Total de archivos: 254
+-Total de archivos: 255
+- [2026-12-07 - Arete de Cirene](2026-12-07-arete-de-cirene.md)
 - [2026-11-30 - Hiparquia de Maronea](2026-11-30-hiparquia-de-maronea.md)
 - [2026-11-23 - Dolce far niente, como acto político](2026-11-23-dolce-far-niente-como-acto-politico.md)
 - [2026-11-18 - El agua de Tales de Mileto: el primer paso hacia el pensamiento racional](2026-11-18-el-agua-de-tales-de-mileto-el-primer-paso-hacia-el-pensamiento-racional.md)
